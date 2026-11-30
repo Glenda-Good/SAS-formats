@@ -1,0 +1,16 @@
+
+                                                   The FCMP Procedure
+
+  Output Library: work.functions.smd
+  User-defined Function: icd10fmt
+
+                                                   The Jenner System               05:43 Monday, November 30, 2026     2
+
+                                                   code      shown
+
+                                                   Q250      Q25.0
+                                                   A01       A01
+                                                   S72001    S72.001
+                                                   E119      E11.9
+                                                   Z00       Z00
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_icd10_format",
+  "source_file": "ICD10 code format.sas",
+  "source_blob_sha": "60ad62f1d1738b6bace344dfa4cc35061aaeef77",
+  "source_commit": "61170c87d8a37a0813e79f07c5d80f4909af683c",
+  "notes": "FCMP function icd10fmt and the $icd10fmt format, unmodified; a short usage step with five sample ICD10 codes appended to apply the format."
+}
